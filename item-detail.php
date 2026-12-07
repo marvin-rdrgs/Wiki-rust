@@ -56,7 +56,7 @@
                 </div>
             </article>
         <?php else: ?>
-            <p class="no-result visible">Item introuvable 💀 (t'as cassé l'URL ?)</p>
+            <p class="no-result visible">Item introuvable</p>
         <?php endif; ?>
     </main>
 </body>

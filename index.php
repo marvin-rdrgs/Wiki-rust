@@ -25,7 +25,7 @@
         <div class="top-row">
 
             <div class="col-left">
-                <a href="#" class="tile tile-new">
+                <a href="items.php" class="tile tile-new">
                     <p>New Items</p>
                 </a>
             </div>
@@ -38,13 +38,13 @@
                 </div>
 
                 <div class="row">
-                    <a href="#" class="tile tile-item tile-jackhammer">
+                    <a href="item-detail.php?id=6" class="tile tile-item tile-jackhammer">
                         <p>Top Item</p>
                     </a>
-                    <a href="#" class="tile tile-item tile-syringe">
+                    <a href="item-detail.php?id=8" class="tile tile-item tile-plan">
                         <p>Top Item</p>
                     </a>
-                    <a href="#" class="tile tile-item tile-ak">
+                    <a href="item-detail.php?id=20" class="tile tile-item tile-t3">
                         <p>Top Item</p>
                     </a>
                 </div>
@@ -52,7 +52,7 @@
 
         </div>
         <div class="bottom-row">
-            <a href="#" class="tile tile-today">
+            <a href="build.php" class="tile tile-today">
                 <p>Today's build</p>
             </a>
         </div>

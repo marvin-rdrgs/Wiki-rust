@@ -174,73 +174,85 @@
             "id" : 1,
             "nom" : "the brand",
             "tag" : "Round core",
-            "img" : "img/base/starter/the-brand.jpg"
+            "img" : "img/base/starter/the-brand.jpg",
+            "link" : "https://youtu.be/u8e9DNQOV_w?si=7PW508V5gvQt-VrZ"
         },       
         {
             "id" : 2,
             "nom" : "the clarity",
             "tag" : "Egg core",
-            "img" : "img/base/starter/the-clarity.jpg"
+            "img" : "img/base/starter/the-clarity.jpg",
+            "link" : "https://youtu.be/ZhDfOvfr-7E?si=2Qw1m7O1aqz4emoO"
         },
         {
             "id" : 3,
             "nom" : "the ingot",
             "tag" : "3x1 core",
-            "img" : "img/base/starter/the-ingot.jpg"
+            "img" : "img/base/starter/the-ingot.jpg",
+            "link" : "https://youtu.be/3kbhdtMpFl0?si=T2zP3Gh-Vg4xS8c0"
         },
         {
             "id" : 4,
             "nom" : "the jackal",
             "tag" : "1x2 core",
-            "img" : "img/base/starter/the-jackal.jpg"
+            "img" : "img/base/starter/the-jackal.jpg",
+            "link" : "https://youtu.be/qE2SeDOUHVs?si=rB6ikhU4evAu7LYM"
         },
         {
             "id" : 5,
             "nom" : "the limit",
             "tag" : "2x2 core",
-            "img" : "img/base/starter/the-limit.jpg"
+            "img" : "img/base/starter/the-limit.jpg",
+            "link" : "https://youtu.be/mxw9qlbbRkU?si=VMo699ioujNYwGZ3"
         },
         {
             "id" : 6,
             "nom" : "the lockbox",
             "tag" : "Round core",
-            "img" : "img/base/starter/the-lockbox.jpg"
+            "img" : "img/base/starter/the-lockbox.jpg",
+            "link" : "https://youtu.be/icPNuo3dUwU?si=PP5RLbTezU11UBpy"
         },
         {
             "id" : 7,
             "nom" : "the omni",
             "tag" : "Egg core",
-            "img" : "img/base/starter/the-omni.jpg"
+            "img" : "img/base/starter/the-omni.jpg",
+            "link" : "https://youtu.be/JlYGR13s8tU?si=7PXXgcwqJboJF0G3"
         },
         {
             "id" : 8,
             "nom" : "the omron",
             "tag" : "4x4 core",
-            "img" : "img/base/starter/the-omron.jpg"
+            "img" : "img/base/starter/the-omron.jpg",
+            "link" : "https://youtu.be/e-M6PXQxGsY?si=i76Ipoa49OWCN5p2"
         },
         {
             "id" : 9,
             "nom" : "the onyx",
             "tag" : "2x2 core",
-            "img" : "img/base/starter/the-onyx.jpg"
+            "img" : "img/base/starter/the-onyx.jpg",
+            "link" : "https://youtu.be/DmoqYgyEyUA?si=QJBTNHiAh--qFKhg"
         },
         {
             "id" : 10,
             "nom" : "the relic",
             "tag" : "Lemon core",
-            "img" : "img/base/starter/the-relic.jpg"
+            "img" : "img/base/starter/the-relic.jpg",
+            "link" : "https://youtu.be/iAnJlXFeFiY?si=ihZ6eTZw4stuHPOb"
         },
         {
             "id" : 11,
             "nom" : "the sentinel",
             "tag" : "4x4 core",
-            "img" : "img/base/starter/the-sentinel.jpg"
+            "img" : "img/base/starter/the-sentinel.jpg",
+            "link" : "https://youtu.be/amwG4nbwXzc?si=rCuZnZJcCqrXxlOK"
         },
                 {
             "id" : 12,
             "nom" : "the spinky",
             "tag" : "2x2 core",
-            "img" : "img/base/starter/the-spinky.jpg"
+            "img" : "img/base/starter/the-spinky.jpg",
+            "link" : "https://youtu.be/JkOkNPnKgCg?si=KUcQbvAQcgmGExJA"
         }
     ]
 }

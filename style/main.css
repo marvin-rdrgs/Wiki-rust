@@ -146,15 +146,15 @@ h1 {
 }
 
 .tile-jackhammer {
-    background-image: url("");
+    background-image: url("../img/items/tools/jackhammer.png");
 }
 
-.tile-syringe {
-    background-image: url("");
+.tile-plan {
+    background-image: url("../img/items/tools/plan.png");
 }
 
-.tile-ak {
-    background-image: url("");
+.tile-t3 {
+    background-image: url("../img/items/workbench/workbench3.png");
 }
 
 .footer {

@@ -44,7 +44,7 @@ $builds = $data["build"];
                 <article class="item-card build"
                     data-nom="<?= htmlspecialchars(strtolower($b["nom"] . " " . $b["tag"])) ?>">
 
-                    <a href="build-detail.php?id=<?= urlencode($b["id"]) ?>" class="item-thumb">
+                    <a href="<?= $b["link"] ?>" class="item-thumb">
                         <img
                             src="<?= htmlspecialchars($b["img"]) ?>"
                             class="item-img"
