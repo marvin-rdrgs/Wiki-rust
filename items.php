@@ -1,4 +1,5 @@
 <?php
+require __DIR__ . "/auth.php";
 $data = json_decode(file_get_contents("json/data.json"), true);
 $weapon = $data["tools"];
 
@@ -27,7 +28,7 @@ sort($categories);
         <nav class="nav">
             <a href="index.php" class="nav-link">Home</a>
             <a href="build.php" class="nav-link">Builds</a>
-            <a href="#" class="nav-link">Se connecter</a>
+            <?= auth_link() ?>
         </nav>
     </header>
 

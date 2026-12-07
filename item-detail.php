@@ -1,3 +1,4 @@
+<?php require __DIR__ . "/auth.php"; ?>
 <?php 
     $id = filter_input(INPUT_GET, "id", FILTER_VALIDATE_INT);
 
@@ -27,7 +28,7 @@
         <nav class="nav">
             <a href="items.php" class="nav-link">Items</a>
             <a href="build.php" class="nav-link">Builds</a>
-            <a href="#" class="nav-link">Se connecter</a>
+            <?= auth_link() ?>
         </nav>
     </header>
 

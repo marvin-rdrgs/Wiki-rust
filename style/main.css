@@ -516,3 +516,80 @@ select.toolbar-field {
     color: var(--color-white);
     font-size: 1.4rem;
 }
+/* ---------- Connexion ---------- */
+
+.auth-page {
+    display: flex;
+    justify-content: center;
+    padding: 40px 15px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 20px;
+    background-color: #2a2a2a;
+    border: 1px solid var(--color-text);
+    border-radius: 5px;
+}
+
+.auth-tabs {
+    display: flex;
+    gap: var(--gap);
+    margin-bottom: 20px;
+}
+
+.auth-tab {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid var(--color-text);
+    border-radius: 5px;
+    color: var(--color-text);
+    text-align: center;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.auth-tab:hover { border-color: var(--color-white); color: var(--color-white); }
+
+.auth-tab.active {
+    background-color: var(--color-red);
+    border-color: var(--color-red);
+    color: var(--color-white);
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.auth-form label {
+    margin-top: 6px;
+    color: var(--color-text);
+    font-size: 0.9rem;
+}
+
+.auth-submit {
+    margin-top: 16px;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--color-red);
+    color: var(--color-white);
+    font: inherit;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.auth-submit:hover { filter: brightness(1.2); }
+
+.auth-errors {
+    margin-bottom: 15px;
+    padding: 10px 10px 10px 28px;
+    border: 1px solid #ff8a8a;
+    border-radius: 5px;
+    color: #ff8a8a;
+    font-size: 0.9rem;
+    font-weight: normal;
+}
