@@ -44,8 +44,16 @@ function auth_link(): string
     return '<a href="connexion.php" class="nav-link">Se connecter</a>';
 }
 
-function login_user(string $pseudo): void
+function login_user(string $pseudo, bool $remember = false): void
 {
     session_regenerate_id(true);
     $_SESSION["user"] = $pseudo;
+
+    if ($remember) { // "Rester connecté" : cookie de session gardé 30 jours
+        $p = session_get_cookie_params();
+        setcookie(session_name(), session_id(), [
+            "expires" => time() + 30 * 86400, "path" => $p["path"],
+            "httponly" => true, "samesite" => "Lax", "secure" => $p["secure"],
+        ]);
+    }
 }
