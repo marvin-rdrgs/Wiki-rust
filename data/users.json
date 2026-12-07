@@ -1,0 +1,23 @@
+[
+    {
+        "key": "idi",
+        "pseudo": "idi",
+        "email": "fdsgasdf@dffasd.com",
+        "hash": "$2y$12$5hwrMLL334U3zCsVeVk4a.98I6ZYMNTOYqNkcOaVrQCfYviTQA3.q",
+        "created": "2026-12-07T08:21:57+00:00"
+    },
+    {
+        "key": "root",
+        "pseudo": "root",
+        "email": "route@gmail.com",
+        "hash": "$2y$12$o3qp6Ok7FoB0\/mpxOnHXVerzISjWu6FUaIL.MyumFWR31bIbk3Lya",
+        "created": "2026-12-07T08:25:15+00:00"
+    },
+    {
+        "steamid": "76561199542566383",
+        "pseudo": "Skayer",
+        "avatar": "https:\/\/avatars.fastly.steamstatic.com\/cd4157d04df12423a05cf2107a9d9143cd7ad182_medium.jpg",
+        "created": "2026-12-07T08:41:03+00:00",
+        "last_login": "2026-12-07T08:41:03+00:00"
+    }
+]

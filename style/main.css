@@ -268,6 +268,7 @@ h1 {
     font-family: inherit;
     font-weight: bold;
     transition: 0.2s;
+    max-height: 50px;
 }
 
 .toolbar-field::placeholder {
@@ -594,7 +595,14 @@ select.toolbar-field {
     font-weight: normal;
 }
 
-/* ---------- Connexion Steam ---------- */
+.auth-or {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+    color: var(--color-text);
+    font-size: 0.85rem;
+}
 
 .auth-title { margin-bottom: 8px; color: var(--color-white); }
 

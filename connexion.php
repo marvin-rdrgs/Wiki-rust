@@ -11,7 +11,7 @@ if (isset($_GET["logout"])) {
 
 $errors = [];
 
-// ---- Étape 3 : retour de Steam ----
+// ---- Étape 3 ----
 if (($_GET["steam"] ?? "") === "return") {
     $err = null;
     $steamId = steam_verify($err);
@@ -171,6 +171,8 @@ $h = fn($s) => htmlspecialchars($s, ENT_QUOTES);
                     <label for="email">E-mail</label>
                     <input class="toolbar-field" type="email" id="email" name="email" value="<?= $h($email) ?>"
                            autocomplete="email">
+
+                    
                 <?php endif; ?>
 
                 <label for="password">Mot de passe</label>
