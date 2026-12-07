@@ -27,14 +27,37 @@
         <nav class="nav">
             <a href="items.php" class="nav-link">Items</a>
             <a href="build.php" class="nav-link">Builds</a>
-            <a href="#" class="nav-link">Calculator</a>
+            <a href="#" class="nav-link">Se connecter</a>
         </nav>
     </header>
 
-    <img
-        src="<?= htmlspecialchars($weapon["img"]) ?>"
-        class="item-img"
-        alt="<?= htmlspecialchars($weapon["nom"]) ?>"
-        loading="lazy">
+    <main class="item-detail">
+        <a href="items.php" class="back-link">← Retour aux items</a>
+
+        <?php if ($weapon): ?>
+            <article class="detail-card">
+                <div class="detail-visual">
+                    <img
+                        src="<?= htmlspecialchars($weapon["img"]) ?>"
+                        class="detail-img"
+                        alt="<?= htmlspecialchars($weapon["nom"]) ?>">
+                </div>
+
+                <div class="detail-info">
+                    <h2 class="detail-name"><?= htmlspecialchars($weapon["nom"]) ?></h2>
+
+                    <?php if (!empty($weapon["categorie"])): ?>
+                        <span class="item-category"><?= htmlspecialchars($weapon["categorie"]) ?></span>
+                    <?php endif; ?>
+
+                    <?php if (!empty($weapon["description"])): ?>
+                        <p class="detail-desc"><?= htmlspecialchars($weapon["description"]) ?></p>
+                    <?php endif; ?>
+                </div>
+            </article>
+        <?php else: ?>
+            <p class="no-result visible">Item introuvable 💀 (t'as cassé l'URL ?)</p>
+        <?php endif; ?>
+    </main>
 </body>
 </html>

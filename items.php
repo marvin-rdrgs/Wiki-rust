@@ -27,7 +27,7 @@ sort($categories);
         <nav class="nav">
             <a href="index.php" class="nav-link">Home</a>
             <a href="build.php" class="nav-link">Builds</a>
-            <a href="#" class="nav-link">Calculator</a>
+            <a href="#" class="nav-link">Se connecter</a>
         </nav>
     </header>
 

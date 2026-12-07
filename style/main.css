@@ -366,9 +366,7 @@ select.toolbar-field {
 }
 
 .item-desc {
-    display: -webkit-box;
-    -webkit-line-clamp: 3;
-    -webkit-box-orient: vertical;
+    display: box;
     overflow: hidden;
     color: var(--color-text);
     font-size: 0.85rem;
@@ -389,29 +387,6 @@ select.toolbar-field {
     display: block;
 }
 
-/* ---------- Mobile ---------- */
-
-@media (max-width: 700px) {
-    .header {
-        height: auto;
-        min-height: 10vh;
-        flex-wrap: wrap;
-        padding: 10px 15px;
-    }
-
-    .logo {
-        width: 100px;
-        height: 50px;
-        object-fit: contain;
-    }
-
-    .items-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .builds .item-thumb { aspect-ratio: 16 / 9; }
-}
-
 .items-grid.builds { 
     grid-template-columns: 1fr; 
 }
@@ -426,4 +401,118 @@ select.toolbar-field {
 
 .builds .item-name { 
     font-size: 1.5rem; 
+}
+
+.item-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-height: 80vh;
+    padding: 10px;
+}
+
+.back-link {
+    align-self: flex-start;
+    padding: 10px;
+    border: 1px solid var(--color-text);
+    border-radius: var(--radius);
+    color: var(--color-text);
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.back-link:hover,
+.back-link:focus-visible {
+    border-color: var(--color-white);
+    color: var(--color-white);
+    outline: none;
+}
+
+.detail-card {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: var(--gap);
+    border: 1px solid var(--color-white);
+    background-color: var(--color-card);
+    overflow: hidden;
+}
+
+.detail-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 360px;
+    padding: 30px;
+    background-color: var(--color-red);
+    border-right: 1px solid var(--color-white);
+}
+
+.detail-img {
+    display: block;
+    width: 100%;
+    max-height: 420px;
+    object-fit: contain;
+    filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.6));
+    transition: 0.2s;
+}
+
+.detail-visual:hover .detail-img {
+    transform: scale(1.05);
+}
+
+/* ---------- Zone infos ---------- */
+
+.detail-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 25px;
+}
+
+.detail-name {
+    color: var(--color-white);
+    font-size: 2rem;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+.detail-desc {
+    color: var(--color-text);
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+/* ---------- Stats ---------- */
+
+.detail-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: var(--gap);
+    margin-top: auto;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px;
+    border: 1px solid var(--color-red);
+    border-radius: var(--radius);
+    background-color: var(--color-bg);
+    transition: 0.2s;
+}
+
+.stat:hover {
+    transform: scale(1.03);
+    border-color: var(--color-white);
+}
+
+.stat dt {
+    color: var(--color-text);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+}
+
+.stat dd {
+    color: var(--color-white);
+    font-size: 1.4rem;
 }

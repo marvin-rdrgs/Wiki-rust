@@ -173,19 +173,19 @@
         {
             "id" : 1,
             "nom" : "the brand",
-            "tag" : "solo/duo shiled wall",
+            "tag" : "Round core",
             "img" : "img/base/starter/the-brand.jpg"
         },       
         {
             "id" : 2,
             "nom" : "the clarity",
-            "tag" : "roof bunker opencore",
+            "tag" : "Egg core",
             "img" : "img/base/starter/the-clarity.jpg"
         },
         {
             "id" : 3,
             "nom" : "the ingot",
-            "tag" : "3 bunker opencore",
+            "tag" : "3x1 core",
             "img" : "img/base/starter/the-ingot.jpg"
         },
         {
@@ -197,49 +197,49 @@
         {
             "id" : 5,
             "nom" : "the limit",
-            "tag" : "core bunkers online tank",
+            "tag" : "2x2 core",
             "img" : "img/base/starter/the-limit.jpg"
         },
         {
             "id" : 6,
             "nom" : "the lockbox",
-            "tag" : "bunker opencore",
+            "tag" : "Round core",
             "img" : "img/base/starter/the-lockbox.jpg"
         },
         {
             "id" : 7,
             "nom" : "the omni",
-            "tag" : "no definition yet",
+            "tag" : "Egg core",
             "img" : "img/base/starter/the-omni.jpg"
         },
         {
             "id" : 8,
             "nom" : "the omron",
-            "tag" : "4x4",
+            "tag" : "4x4 core",
             "img" : "img/base/starter/the-omron.jpg"
         },
         {
             "id" : 9,
             "nom" : "the onyx",
-            "tag" : "2x2",
+            "tag" : "2x2 core",
             "img" : "img/base/starter/the-onyx.jpg"
         },
         {
             "id" : 10,
             "nom" : "the relic",
-            "tag" : "tc hiding tech",
+            "tag" : "Lemon core",
             "img" : "img/base/starter/the-relic.jpg"
         },
         {
             "id" : 11,
             "nom" : "the sentinel",
-            "tag" : "4x4 opencors peekdown",
+            "tag" : "4x4 core",
             "img" : "img/base/starter/the-sentinel.jpg"
         },
                 {
             "id" : 12,
             "nom" : "the spinky",
-            "tag" : "core bunker opencore",
+            "tag" : "2x2 core",
             "img" : "img/base/starter/the-spinky.jpg"
         }
     ]

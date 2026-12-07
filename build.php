@@ -23,7 +23,7 @@ $builds = $data["build"];
         <nav class="nav">
             <a href="index.php" class="nav-link">Home</a>
             <a href="items.php" class="nav-link">Items</a>
-            <a href="#" class="nav-link">Calculator</a>
+            <a href="#" class="nav-link">Se connecter</a>
         </nav>
     </header>
 

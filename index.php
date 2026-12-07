@@ -18,7 +18,7 @@
         <nav class="nav">
             <a href="items.php" class="nav-link">Items</a>
             <a href="build.php" class="nav-link">Builds</a>
-            <a href="#" class="nav-link">Calculator</a>
+            <a href="#" class="nav-link">Se connecter</a>
         </nav>
     </header>
     <main class="layout">
